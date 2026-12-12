@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hangul-nfc"
+dynamic = ["version"]
+description = "Fix decomposed (NFD) Korean Hangul file names and text from macOS into NFC. 맥에서 넘어온 자소 분리 한글 파일 이름 복원."
+readme = "README.pypi.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["hangul", "korean", "unicode", "nfc", "nfd", "macos", "filename"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Natural Language :: Korean",
+  "Topic :: System :: Filesystems",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.scripts]
+hangul-nfc = "hangul_nfc.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "hangul_nfc.__version__" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/coconutwater9022/hangul-nfc"
+Issues = "https://github.com/coconutwater9022/hangul-nfc/issues"
