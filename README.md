@@ -22,3 +22,7 @@ apply_renames(plan_renames(["./photos"]))
 - 폴더는 안쪽부터 바꿔 경로가 어긋나지 않습니다.
 
 MIT License
+
+## 응원하기
+
+도움이 됐다면 [투네이션](https://toon.at/donate/watercoconut)으로 응원해 주세요. 후원은 선택이며 모든 기능은 계속 무료입니다.
